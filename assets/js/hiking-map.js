@@ -115,6 +115,15 @@ if (atlas) {
       atlas.querySelector("#place-name").textContent = place.name;
       atlas.querySelector(".atlas-kind").textContent = place.kind;
       atlas.querySelector(".atlas-state").textContent = place.state;
+      const visit = atlas.querySelector(".atlas-visit");
+      const time = visit.querySelector("time");
+      visit.hidden = !place.visited;
+      time.textContent = place.visited ? place.visited.replaceAll("-", ".") : "";
+      if (/^\d{4}-\d{2}(?:-\d{2})?$/.test(place.visited || "")) {
+        time.setAttribute("datetime", place.visited);
+      } else {
+        time.removeAttribute("datetime");
+      }
       const photo = atlas.querySelector(".atlas-photo");
       const image = photo.querySelector("img");
       photo.hidden = !place.photo;

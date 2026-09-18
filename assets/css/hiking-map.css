@@ -156,6 +156,22 @@
   color: #64786b;
   margin-bottom: 0;
 }
+.atlas-detail .atlas-visit {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 16px 0 0;
+  color: #64786b;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.atlas-visit span,
+.atlas-visit time {
+  font: inherit;
+  color: inherit;
+  letter-spacing: normal;
+}
 .atlas-close {
   position: absolute;
   right: 10px;
@@ -297,6 +313,7 @@
   background: var(--pin-color);
   color: white;
   box-shadow: 0 3px 8px #254c4333;
+  transform: scale(0.75);
   transition:
     transform 180ms,
     box-shadow 180ms;
@@ -334,7 +351,7 @@
 .atlas-pin:hover .atlas-pin-face,
 .atlas-pin:focus-visible .atlas-pin-face,
 .atlas-pin[aria-pressed="true"] .atlas-pin-face {
-  transform: translateY(-3px) scale(1.15);
+  transform: translateY(-3px) scale(0.8625);
   box-shadow:
     0 5px 12px #254c433b,
     0 0 0 5px #ffffff65;

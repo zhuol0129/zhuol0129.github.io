@@ -32,6 +32,7 @@ nav: false
       <p class="atlas-kind"></p>
       <h2 id="place-name"></h2>
       <p class="atlas-state"></p>
+      <p class="atlas-visit" hidden><span>Visited</span><time></time></p>
       <a class="atlas-photo" hidden><img alt="" loading="lazy"></a>
       <!-- Future content belongs to Zoe: personal photos and travel notes, with no official park links. -->
     </aside>

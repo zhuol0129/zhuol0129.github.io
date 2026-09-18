@@ -1,6 +1,7 @@
 [
   {
     "id": "ACAD",
+    "visited": "2026-06",
     "name": "Acadia",
     "state": "Maine",
     "category": "park",
@@ -16,6 +17,7 @@
   },
   {
     "id": "CAVE",
+    "visited": "2023-02",
     "name": "Carlsbad Caverns",
     "state": "New Mexico",
     "category": "park",
@@ -31,6 +33,7 @@
   },
   {
     "id": "CUVA",
+    "visited": "2026-06",
     "name": "Cuyahoga Valley",
     "state": "Ohio",
     "category": "park",
@@ -46,6 +49,7 @@
   },
   {
     "id": "DEVA",
+    "visited": "2025-12",
     "name": "Death Valley",
     "state": "California · Nevada",
     "category": "park",
@@ -61,6 +65,7 @@
   },
   {
     "id": "GUMO",
+    "visited": "2023-02",
     "name": "Guadalupe Mountains",
     "state": "Texas",
     "category": "park",
@@ -76,6 +81,7 @@
   },
   {
     "id": "JOTR",
+    "visited": "2025-01",
     "name": "Joshua Tree",
     "state": "California",
     "category": "park",
@@ -91,6 +97,7 @@
   },
   {
     "id": "PISG",
+    "visited": "2024-03",
     "name": "Pisgah",
     "state": "North Carolina",
     "category": "forest",
@@ -106,6 +113,7 @@
   },
   {
     "id": "SAAN",
+    "visited": "2026-02",
     "name": "San Antonio Missions",
     "state": "Texas",
     "category": "historic",
@@ -121,6 +129,7 @@
   },
   {
     "id": "WHSA",
+    "visited": "2023-02",
     "name": "White Sands",
     "state": "New Mexico",
     "category": "park",
@@ -136,6 +145,7 @@
   },
   {
     "id": "ZION",
+    "visited": "2023-11",
     "name": "Zion",
     "state": "Utah",
     "category": "park",
