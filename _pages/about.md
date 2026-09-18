@@ -16,9 +16,11 @@ profile:
         .post > .post-header .post-title { font-size: 2.25rem; }
         .post > article > .clearfix > h2 { font-size: 1.375rem; margin-top: 2.5rem; }
       }
-      .hobbies-grid { display: grid; grid-template-columns: minmax(0, 1fr); width: 25%; gap: 1.5rem; margin: 1.5rem 0 2rem; }
+      .hobbies-grid { display: grid; grid-template-columns: minmax(0, 1fr); width: 25%; min-width: min(12rem, 100%); gap: 1.5rem; margin: 1.5rem 0 2rem; }
       @media (max-width: 600px) { .hobbies-grid { width: 100%; } }
       .hobby-label { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-bottom: 0.65rem; font-size: 0.95rem; }
+      .hobby-name { display: inline-flex; align-items: center; gap: 0.4rem; }
+      .hobby-icon-image { height: 24px; flex: none; }
       .hobby-bar { height: 9px; border-radius: 8px; background: #e4e9ec; overflow: hidden; }
       .hobby-fill { height: 100%; border-radius: inherit; background: #496b80; }
       html[data-theme="dark"] .hobby-bar { background: #343e45; }
@@ -176,9 +178,14 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
   <div class="education-entry-institution">Deloitte · Beijing, China</div>
 </div>
 
+{% comment %}
+Temporarily hidden at Zoe's request. Revisit after Psychonomics; remove this
+comment block to restore the section. Bibliography entries remain unchanged.
+
 ## Presentations
 
 {% include selected_papers.liquid %}
+{% endcomment %}
 
 ## Awards
 
@@ -224,7 +231,14 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
   {% for hobby in site.data.hobbies %}
   <div class="hobby-item">
     <div class="hobby-label">
-      <span><span aria-hidden="true">{{ hobby.icon }}</span> {{ hobby.name }}</span>
+      <span class="hobby-name">
+        {% if hobby.icon_image %}
+        <img class="hobby-icon-image" src="{{ hobby.icon_image | relative_url }}" width="{{ hobby.icon_width | default: 24 }}" height="24" alt="{{ hobby.icon_description }}" title="{{ hobby.icon_description }}">
+        {% else %}
+        <span aria-hidden="true">{{ hobby.icon }}</span>
+        {% endif %}
+        {{ hobby.name }}
+      </span>
     </div>
     <div class="hobby-bar" role="meter" aria-label="{{ hobby.name }}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ hobby.percent }}">
       <div class="hobby-fill" style="width: {{ hobby.percent }}%;"></div>

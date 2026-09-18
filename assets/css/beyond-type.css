@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "Beyond Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/source-serif-4/source-serif-4-latin-400.woff2") format("woff2");
+}
+
+.post:has(.beyond-index, .hiking-atlas, .beyond-basketball) .post-title {
+  font-family: "Beyond Serif", "Iowan Old Style", Georgia, serif;
+  font-size: clamp(36px, 4.5vw, 44px);
+  font-weight: 400;
+  font-optical-sizing: auto;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}

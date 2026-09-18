@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ACAD",
+    "name": "Acadia",
+    "state": "Maine",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-68.24546, 44.33794],
+    "bounds": [
+      [-68.66049, 44.00344],
+      [-68.03005, 44.42983]
+    ],
+    "url": "https://www.nps.gov/acad/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "CAVE",
+    "name": "Carlsbad Caverns",
+    "state": "New Mexico",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-104.60125, 32.12007],
+    "bounds": [
+      [-104.68478, 32.04085],
+      [-104.37077, 32.19909]
+    ],
+    "url": "https://www.nps.gov/cave/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "CUVA",
+    "name": "Cuyahoga Valley",
+    "state": "Ohio",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-81.56969, 41.2092],
+    "bounds": [
+      [-81.64827, 41.0897],
+      [-81.49112, 41.42046]
+    ],
+    "url": "https://www.nps.gov/cuva/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "DEVA",
+    "name": "Death Valley",
+    "state": "California · Nevada",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-117.1388, 36.56682],
+    "bounds": [
+      [-118.00106, 35.59101],
+      [-116.27655, 37.34946]
+    ],
+    "url": "https://www.nps.gov/deva/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "GUMO",
+    "name": "Guadalupe Mountains",
+    "state": "Texas",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-104.9008, 31.90686],
+    "bounds": [
+      [-105.02536, 31.81319],
+      [-104.71119, 32.00041]
+    ],
+    "url": "https://www.nps.gov/gumo/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "JOTR",
+    "name": "Joshua Tree",
+    "state": "California",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-115.95329, 33.89934],
+    "bounds": [
+      [-116.45775, 33.6702],
+      [-115.26226, 34.12935]
+    ],
+    "url": "https://www.nps.gov/jotr/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "PISG",
+    "name": "Pisgah",
+    "state": "North Carolina",
+    "category": "forest",
+    "kind": "National Forest",
+    "center": [-82.33843999999999, 35.72149],
+    "bounds": [
+      [-83.11128, 35.08065],
+      [-81.5656, 36.36233]
+    ],
+    "url": "https://www.fs.usda.gov/r08/northcarolina",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "SAAN",
+    "name": "San Antonio Missions",
+    "state": "Texas",
+    "category": "historic",
+    "kind": "National Historical Park",
+    "center": [-98.45468, 29.33274],
+    "bounds": [
+      [-98.4961, 29.09124],
+      [-98.16009, 29.39252]
+    ],
+    "url": "https://www.nps.gov/saan/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "WHSA",
+    "name": "White Sands",
+    "state": "New Mexico",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-106.32595, 32.76477],
+    "bounds": [
+      [-106.47963, 32.65628],
+      [-106.14012, 32.87312]
+    ],
+    "url": "https://www.nps.gov/whsa/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "ZION",
+    "name": "Zion",
+    "state": "Utah",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-113.04573, 37.27952],
+    "bounds": [
+      [-113.2283, 37.14136],
+      [-112.86346, 37.50429]
+    ],
+    "url": "https://www.nps.gov/zion/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  }
+]

@@ -1,17 +1,44 @@
 <style>
-  html { scroll-behavior: smooth; }
-  #about { scroll-margin-top: 80px; }
-  #navbar .container { max-width: 1200px; }
-  #navbar .navbar-brand { display: none; }
-  #navbar .nav-link { font-size: 0.9rem; }
-  @media (max-width: 1100px) {
-    #navbar .navbar-toggler-main { display: block !important; margin-left: auto; }
-    #navbar .navbar-collapse-main { display: none !important; flex-basis: 100%; }
-    #navbar .navbar-collapse-main.show { display: block !important; }
-    #navbar .navbar-menu-list { flex-direction: column !important; align-items: stretch; }
-    #navbar .container { flex-wrap: wrap; }
+  html {
+    scroll-behavior: smooth;
   }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  #about {
+    scroll-margin-top: 80px;
+  }
+  #navbar .container {
+    max-width: 1200px;
+  }
+  #navbar .navbar-brand {
+    display: none;
+  }
+  #navbar .nav-link {
+    font-size: 0.9rem;
+  }
+  @media (max-width: 1100px) {
+    #navbar .navbar-toggler-main {
+      display: block !important;
+      margin-left: auto;
+    }
+    #navbar .navbar-collapse-main {
+      display: none !important;
+      flex-basis: 100%;
+    }
+    #navbar .navbar-collapse-main.show {
+      display: block !important;
+    }
+    #navbar .navbar-menu-list {
+      flex-direction: column !important;
+      align-items: stretch;
+    }
+    #navbar .container {
+      flex-wrap: wrap;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
 </style>
 <header>
   <!-- Nav Bar -->
@@ -57,9 +84,21 @@
       <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
         <ul class="navbar-nav navbar-menu-list flex-nowrap">
           {% for item in site.data.navigation %}
-          <li class="nav-item">
-            <a class="nav-link" href="{% if page.permalink != '/' %}{{ '/' | relative_url }}{% endif %}#{{ item.anchor }}">{{ item.title }}</a>
-          </li>
+            <li class="nav-item">
+              {% if item.url %}
+                <a
+                  class="nav-link"
+                  href="{{ item.url | relative_url }}"
+                  {% if page.url == item.url %}
+                    aria-current="page"
+                  {% endif %}
+                >
+                  {{- item.title -}}
+                </a>
+              {% else %}
+                <a class="nav-link" href="{% if page.permalink != '/' %}{{ '/' | relative_url }}{% endif %}#{{ item.anchor }}">{{ item.title }}</a>
+              {% endif %}
+            </li>
           {% endfor %}
           {% if site.search_enabled %}
             <!-- Search -->
