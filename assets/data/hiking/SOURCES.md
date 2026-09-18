@@ -1,0 +1,15 @@
+# Hiking map data
+
+Retrieved September 18, 2026. The visited-place list comes from Zoe; its alphabetical order does not represent trip order. No dates or personal photos are inferred.
+
+- Park boundaries and overview centroids: [National Park Service, Land Resources Division](https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer), layers 2 and 0. Selected `UNIT_CODE` values: ACAD, CAVE, CUVA, DEVA, GUMO, JOTR, SAAN, WHSA, ZION. Queries use GeoJSON, EPSG:4326, five decimal places, and a 0.0005-degree simplification tolerance. Boundaries describe park extents, not land ownership.
+- Pisgah: [US Forest Service, Original Proclaimed National Forests](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_ProclaimedForestBoundaries_01/MapServer/0), `forestname = 'Pisgah National Forest'`, with the same geographic query settings. This is a proclaimed administrative extent, which includes lands of other ownership. Its overview marker is the midpoint of that extent.
+- US state outlines: [us-atlas 3.0.1](https://github.com/topojson/us-atlas), `states-10m.json`, converted to GeoJSON with [topojson-client 3.1.0](https://github.com/topojson/topojson-client). ISC license included in `us-atlas-LICENSE.txt`.
+- Land and lakes: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), public domain, 1:110m `ne_110m_land` and `ne_110m_lakes`, from [natural-earth-vector](https://github.com/nvkelso/natural-earth-vector/tree/master/geojson). Non-geometric attributes removed. These generalized context layers are not suitable for navigation.
+- Map renderer: [MapLibre GL JS 6.10.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.10.0), self-hosted ESM build with its BSD license in `assets/maplibre/6.10.0/`. No map key, external tiles, location tracking, or runtime data service is required.
+
+The interface restores the early-morning atlas design: pale blue-green water, cream land, colored park extents, category markers, zoom controls, and an optional tilted view. Selecting a marker, region, or place button zooms to its extent and highlights it in terracotta. The details card shows its name, category, and state; Escape or the close button dismisses the card. Beyond's shared heading font is retained.
+
+This is a personal travel map. There is no “Explore this place” action or link to a park's official website. The place list uses buttons that select locations inside the map. Official URLs remain in the data only as reference metadata. The small map-data credits identify sources. Photo fields remain empty until Zoe supplies her own images; personal photos and writing can be added to the details card later.
+
+Pins retain a fine connector to their geographic point when separated for readability. The opening view covers the contiguous United States, where all currently listed places are located; the state dataset also contains Alaska and Hawaii. If the map fails to load or JavaScript is disabled, the visited-place list remains visible with its selection buttons disabled.

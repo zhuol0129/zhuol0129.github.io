@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Wide, treaded tires and a compact frame distinguish the mountain bike. -->
+    <g stroke="#52666c">
+      <circle cx="6.5" cy="16.5" r="5.1" stroke-width="1.6"/>
+      <circle cx="25.5" cy="16.5" r="5.1" stroke-width="1.6"/>
+      <circle cx="6.5" cy="16.5" r="5.7" stroke-width=".6" stroke-dasharray="1 2"/>
+      <circle cx="25.5" cy="16.5" r="5.7" stroke-width=".6" stroke-dasharray="1 2"/>
+    </g>
+    <path d="m6.5 16.5 4.6-8 4.7 8H6.5Zm4.6-8 10.4-2-5.7 10M20.9 4.5l4.6 12" stroke="#bd805c" stroke-width="1.7"/>
+    <path d="m22.5 9 2.8 6.8" stroke="#789298" stroke-width="1.5"/>
+    <path d="m11.1 8.5-1-3M7.8 5.5h4.5M20.9 4.5l-.7-2H24" stroke="#52666c" stroke-width="1.6"/>
+    <path d="m15.8 16.5 1.6 2H19" stroke="#52666c" stroke-width="1.2"/>
+    <circle cx="15.8" cy="16.5" r="1.2" fill="#789298"/>
+  </g>
+</svg>
