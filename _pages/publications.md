@@ -13,6 +13,9 @@ nav_order: 2
 
 <div class="publications">
 
+{% capture publications %}
 {% bibliography %}
+{% endcapture %}
+{{ publications | replace: '<em>In ', '<em>' }}
 
 </div>

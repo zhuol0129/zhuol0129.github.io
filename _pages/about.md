@@ -178,14 +178,12 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
   <div class="education-entry-institution">Deloitte · Beijing, China</div>
 </div>
 
-{% comment %}
-Temporarily hidden at Zoe's request. Revisit after Psychonomics; remove this
-comment block to restore the section. Bibliography entries remain unchanged.
-
 ## Presentations
 
+{% capture presentations %}
 {% include selected_papers.liquid %}
-{% endcomment %}
+{% endcapture %}
+{{ presentations | replace: '<em>In ', '<em>' }}
 
 ## Awards
 
