@@ -109,7 +109,7 @@ latest_posts:
   enabled: false
 ---
 
-I study human episodic memory, aging, and cultural differences. Currently, I work with [Dr. Audrey Duarte](https://www.liberalarts.utexas.edu/psychology/faculty/ad48777) at the <a class="affiliation-link" href="https://duartelab.la.utexas.edu/">Memory and Aging Lab</a>. During my undergrad, I worked with [Dr. Thad Polk](https://sites.lsa.umich.edu/polklab/) at the Computational & Cognitive Neuroscience Lab and [Dr. Shinobu Kitayama](https://sites.lsa.umich.edu/kitayama/) at the Culture & Cognition Lab.
+I study human episodic memory, aging, and cultural differences. Currently, I work with [Dr. Audrey Duarte](https://duartelab.la.utexas.edu/) at the Memory and Aging Lab. During my undergrad, I worked with [Dr. Thad Polk](https://sites.lsa.umich.edu/polklab/) at the Computational & Cognitive Neuroscience Lab and [Dr. Shinobu Kitayama](https://sites.lsa.umich.edu/kitayama/) at the Culture & Cognition Lab.
 
 ## Education
 
@@ -118,7 +118,7 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
     <h3>Ph.D. in Psychology (Cognitive Neuroscience)</h3>
     <span class="education-entry-date">Aug 2025 – May 2030 (expected)</span>
   </div>
-  <div class="education-entry-institution"><a class="affiliation-link" href="https://www.utexas.edu/">The University of Texas at Austin</a> · Austin, Texas, USA</div>
+  <div class="education-entry-institution">The University of Texas at Austin · Austin, Texas, USA</div>
 </div>
 
 <div class="education-entry">
