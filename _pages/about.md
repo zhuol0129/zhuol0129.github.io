@@ -111,28 +111,6 @@ latest_posts:
 
 I study human episodic memory, aging, and cultural differences. Currently, I work with [Dr. Audrey Duarte](https://duartelab.la.utexas.edu/) at the Memory and Aging Lab. During my undergrad, I worked with [Dr. Thad Polk](https://sites.lsa.umich.edu/polklab/) at the Computational & Cognitive Neuroscience Lab and [Dr. Shinobu Kitayama](https://sites.lsa.umich.edu/kitayama/) at the Culture & Cognition Lab.
 
-## Education
-
-<div class="education-entry">
-  <div class="education-entry-header">
-    <h3>Ph.D. in Psychology (Cognitive Neuroscience)</h3>
-    <span class="education-entry-date">Aug 2025 – May 2030 (expected)</span>
-  </div>
-  <div class="education-entry-institution">The University of Texas at Austin · Austin, Texas, USA</div>
-</div>
-
-<div class="education-entry">
-  <div class="education-entry-header">
-    <h3>B.S. — Double Major</h3>
-    <span class="education-entry-date">Aug 2022 – May 2025</span>
-  </div>
-  <div class="education-entry-institution">University of Michigan · Ann Arbor, Michigan, USA</div>
-  <ul class="education-entry-majors">
-    <li>Biopsychology, Cognition, and Neuroscience (BCN) — <strong>Honors</strong></li>
-    <li>Economics</li>
-  </ul>
-</div>
-
 ## Research
 
 **Cultural differences in episodic memory.** How does the brain encode and retrieve relationships between objects and their backgrounds, especially when they are congruent or incongruent? How do these processes differ across cultures and with how independent or interdependent a person is?
@@ -192,6 +170,28 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
     <span class="education-entry-date">Jun 2023 – Aug 2023</span>
   </div>
   <div class="education-entry-institution">Deloitte · Beijing, China</div>
+</div>
+
+## Education
+
+<div class="education-entry">
+  <div class="education-entry-header">
+    <h3>Ph.D. in Psychology (Cognitive Neuroscience)</h3>
+    <span class="education-entry-date">Aug 2025 – May 2030 (expected)</span>
+  </div>
+  <div class="education-entry-institution">The University of Texas at Austin · Austin, Texas, USA</div>
+</div>
+
+<div class="education-entry">
+  <div class="education-entry-header">
+    <h3>B.S. — Double Major</h3>
+    <span class="education-entry-date">Aug 2022 – May 2025</span>
+  </div>
+  <div class="education-entry-institution">University of Michigan · Ann Arbor, Michigan, USA</div>
+  <ul class="education-entry-majors">
+    <li>Biopsychology, Cognition, and Neuroscience (BCN) — <strong>Honors</strong></li>
+    <li>Economics</li>
+  </ul>
 </div>
 
 ## Awards
