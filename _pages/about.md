@@ -62,6 +62,11 @@ profile:
       .post .publications ol.bibliography > li > .row { display: block; margin-left: 0; margin-right: 0; }
       .post .publications ol.bibliography .abbr { display: none; }
       .post .publications ol.bibliography > li > .row > [id] { width: 100%; max-width: 100%; flex: none; margin-left: 0; padding-left: 0; padding-right: 0; }
+      .post .publications .links a.btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.4rem 0.75rem; border: 1px solid currentColor; border-radius: 3px; background: transparent; color: var(--global-theme-color); font-size: 0.875rem; line-height: 1.35; text-decoration: none; transform-origin: left center; transition: transform 160ms ease, background-color 160ms ease; }
+      .post .publications .links a.btn:hover,
+      .post .publications .links a.btn:focus-visible { color: var(--global-theme-color); background: color-mix(in srgb, var(--global-theme-color) 8%, var(--global-bg-color)); transform: scale(1.04); }
+      @media (pointer: coarse) { .post .publications .links a.btn { min-height: 44px; } }
+      @media (prefers-reduced-motion: reduce) { .post .publications .links a.btn { transition: none; } }
       .education-entry { margin-bottom: 1.5rem; }
       .education-entry-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; }
       .education-entry-header h3, .post .news table th { font-size: 1rem; font-weight: 400; }
@@ -121,7 +126,7 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
 {% capture presentations %}
 {% include selected_papers.liquid %}
 {% endcapture %}
-{{ presentations | replace: '<em>In ', '<em>' }}
+{{ presentations | replace: '<em>In ', '<em>' | replace: '>Poster</a>', '><i class="fa-regular fa-file-lines" aria-hidden="true"></i><span>Poster</span><span aria-hidden="true">↗</span></a>' }}
 
 ## News
 
