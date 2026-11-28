@@ -112,6 +112,13 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
 
 **GABA, neural distinctiveness, and memory in the aging population.** As people age, patterns of brain activity elicited by different categories of visual stimuli become less distinct—a phenomenon known as age-related neural dedifferentiation. How does this affect memory? Specifically, do brain activity patterns become less distinct when older adults recall objects versus scenes?
 
+## Presentations
+
+{% capture presentations %}
+{% include selected_papers.liquid %}
+{% endcapture %}
+{{ presentations | replace: '<em>In ', '<em>' }}
+
 ## Education
 
 <div class="education-entry">
@@ -177,13 +184,6 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
   </div>
   <div class="education-entry-institution">Deloitte · Beijing, China</div>
 </div>
-
-## Presentations
-
-{% capture presentations %}
-{% include selected_papers.liquid %}
-{% endcapture %}
-{{ presentations | replace: '<em>In ', '<em>' }}
 
 ## Awards
 
