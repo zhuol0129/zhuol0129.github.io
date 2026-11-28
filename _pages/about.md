@@ -35,6 +35,10 @@ profile:
         .post > article > .profile { float: none; width: 100%; max-width: 330px; margin: 0 0 2rem; }
       }
       .profile .more-info a { color: inherit; text-decoration: none; text-underline-offset: 3px; }
+      .post a.affiliation-link { display: inline-block; transform-origin: left center; transition: transform 160ms ease; }
+      .post a.affiliation-link:hover,
+      .post a.affiliation-link:focus-visible { transform: scale(1.05); }
+      @media (prefers-reduced-motion: reduce) { .post a.affiliation-link { transition: none; } }
       .profile-links { display: flex; gap: 0.75rem; margin-top: 0.75rem; }
       .profile .more-info .profile-links a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; font-size: 1.8rem; text-decoration: none; transition: transform 160ms ease; }
       .profile .more-info .profile-links a:hover,
@@ -70,8 +74,8 @@ profile:
       <div style="font-size: 22px; margin-bottom: 10px;">Zhuo (Zoe) Li</div>
       <div><strong>PhD Student</strong></div>
       <div>Psychology (Cognitive Neuroscience)</div>
-      <div>University of Texas at Austin</div>
-      <div>Memory and Aging Lab</div>
+      <div><a class="affiliation-link" href="https://www.utexas.edu/">The University of Texas at Austin</a></div>
+      <div><a class="affiliation-link" href="https://duartelab.la.utexas.edu/">Memory and Aging Lab</a></div>
       <div style="margin-top: 1rem;">
         <a href="mailto:zhuoli@utexas.edu"><i class="fa-solid fa-envelope fa-fw" aria-hidden="true"></i> zhuoli@utexas.edu</a>
       </div>
@@ -104,7 +108,7 @@ latest_posts:
   enabled: false
 ---
 
-I study human episodic memory, aging, and cultural differences. Currently, I work with [Dr. Audrey Duarte](https://duartelab.la.utexas.edu/) at the Memory and Aging Lab. During my undergrad, I worked with [Dr. Thad Polk](https://sites.lsa.umich.edu/polklab/) at the Computational & Cognitive Neuroscience Lab and [Dr. Shinobu Kitayama](https://sites.lsa.umich.edu/kitayama/) at the Culture & Cognition Lab.
+I study human episodic memory, aging, and cultural differences. Currently, I work with [Dr. Audrey Duarte](https://www.liberalarts.utexas.edu/psychology/faculty/ad48777) at the <a class="affiliation-link" href="https://duartelab.la.utexas.edu/">Memory and Aging Lab</a>. During my undergrad, I worked with [Dr. Thad Polk](https://sites.lsa.umich.edu/polklab/) at the Computational & Cognitive Neuroscience Lab and [Dr. Shinobu Kitayama](https://sites.lsa.umich.edu/kitayama/) at the Culture & Cognition Lab.
 
 ## Research
 
@@ -126,7 +130,7 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
     <h3>Ph.D. in Psychology (Cognitive Neuroscience)</h3>
     <span class="education-entry-date">Aug 2025 – May 2030 (expected)</span>
   </div>
-  <div class="education-entry-institution">University of Texas at Austin · Austin, Texas, USA</div>
+  <div class="education-entry-institution"><a class="affiliation-link" href="https://www.utexas.edu/">The University of Texas at Austin</a> · Austin, Texas, USA</div>
 </div>
 
 <div class="education-entry">
