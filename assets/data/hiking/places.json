@@ -64,6 +64,22 @@
     "photoAlt": ""
   },
   {
+    "id": "GOGA",
+    "visited": "2026-11",
+    "name": "Golden Gate Bridge",
+    "state": "California",
+    "category": "park",
+    "kind": "National Recreation Area",
+    "center": [-122.47794, 37.81889],
+    "bounds": [
+      [-122.93987, 37.43381],
+      [-122.27674, 38.22175]
+    ],
+    "url": "https://www.nps.gov/goga/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
     "id": "GUMO",
     "visited": "2023-02",
     "name": "Guadalupe Mountains",
