@@ -68,7 +68,6 @@ profile:
       .education-entry-header h3 { margin: 0; }
       .education-entry-date { font-size: 0.9rem; white-space: nowrap; }
       .education-entry-institution { margin-top: 0.25rem; }
-      .education-entry-majors { margin: 0.5rem 0 0; padding-left: 1.25rem; }
       .award-description { margin-top: 0.25rem; font-size: 0.9rem; }
     </style>
     <div style="font-family: Roboto, sans-serif; font-size: 15px; font-weight: 300; line-height: 1.5;">
@@ -184,14 +183,11 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
 
 <div class="education-entry">
   <div class="education-entry-header">
-    <h3>B.S. — Double Major</h3>
+    <h3>B.S. in Biopsychology, Cognition, and Neuroscience (Honors)</h3>
     <span class="education-entry-date">Aug 2022 – May 2025</span>
   </div>
   <div class="education-entry-institution">University of Michigan · Ann Arbor, Michigan, USA</div>
-  <ul class="education-entry-majors">
-    <li>Biopsychology, Cognition, and Neuroscience (BCN) — <strong>Honors</strong></li>
-    <li>Economics</li>
-  </ul>
+  <div>Double Major: Economics</div>
 </div>
 
 ## Awards
