@@ -110,19 +110,6 @@ latest_posts:
 
 I study human episodic memory, aging, and cultural differences. Currently, I work with [Dr. Audrey Duarte](https://www.liberalarts.utexas.edu/psychology/faculty/ad48777) at the <a class="affiliation-link" href="https://duartelab.la.utexas.edu/">Memory and Aging Lab</a>. During my undergrad, I worked with [Dr. Thad Polk](https://sites.lsa.umich.edu/polklab/) at the Computational & Cognitive Neuroscience Lab and [Dr. Shinobu Kitayama](https://sites.lsa.umich.edu/kitayama/) at the Culture & Cognition Lab.
 
-## Research
-
-**Cultural differences in episodic memory.** How does the brain encode and retrieve relationships between objects and their backgrounds, especially when they are congruent or incongruent? How do these processes differ across cultures and with how independent or interdependent a person is?
-
-**GABA, neural distinctiveness, and memory in the aging population.** As people age, patterns of brain activity elicited by different categories of visual stimuli become less distinct—a phenomenon known as age-related neural dedifferentiation. How does this affect memory? Specifically, do brain activity patterns become less distinct when older adults recall objects versus scenes?
-
-## Presentations
-
-{% capture presentations %}
-{% include selected_papers.liquid %}
-{% endcapture %}
-{{ presentations | replace: '<em>In ', '<em>' }}
-
 ## Education
 
 <div class="education-entry">
@@ -140,6 +127,19 @@ I study human episodic memory, aging, and cultural differences. Currently, I wor
   </div>
   <div class="education-entry-institution">University of Michigan · Ann Arbor, Michigan, USA</div>
 </div>
+
+## Research
+
+**Cultural differences in episodic memory.** How does the brain encode and retrieve relationships between objects and their backgrounds, especially when they are congruent or incongruent? How do these processes differ across cultures and with how independent or interdependent a person is?
+
+**GABA, neural distinctiveness, and memory in the aging population.** As people age, patterns of brain activity elicited by different categories of visual stimuli become less distinct—a phenomenon known as age-related neural dedifferentiation. How does this affect memory? Specifically, do brain activity patterns become less distinct when older adults recall objects versus scenes?
+
+## Presentations
+
+{% capture presentations %}
+{% include selected_papers.liquid %}
+{% endcapture %}
+{{ presentations | replace: '<em>In ', '<em>' }}
 
 ## News
 
