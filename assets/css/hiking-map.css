@@ -240,10 +240,6 @@
 .atlas-places [data-kind="tribal"]::before {
   background: #7b6b91;
 }
-.atlas-legend [data-kind="landmark"]::before,
-.atlas-places [data-kind="landmark"]::before {
-  background: #716c62;
-}
 .atlas-selection-status {
   font-size: 11px;
   color: var(--atlas-muted);
