@@ -236,6 +236,10 @@
 .atlas-places [data-kind="recreation"]::before {
   background: #4c7890;
 }
+.atlas-legend [data-kind="historic-landmark"]::before,
+.atlas-places [data-kind="historic-landmark"]::before {
+  background: #9b7a43;
+}
 .atlas-legend [data-kind="tribal"]::before,
 .atlas-places [data-kind="tribal"]::before {
   background: #7b6b91;

@@ -153,9 +153,17 @@ if (atlas) {
       park: '<path d="m2 13 5-9 4 6 2-3 4 6H2Z"/><path d="m5.3 7 1.7 2 1.7-2"/>',
       forest: '<path d="m9 2-4 5h2l-4 5h5v4h2v-4h5l-4-5h2L9 2Z"/>',
       historic: '<path d="M3 16V7l6-4 6 4v9M1 16h16M6 16v-6h6v6M7 6h4"/>',
+      "historic-landmark": '<path d="m2 6 7-4 7 4H2ZM4 8v6M9 8v6M14 8v6M2 16h14"/>',
       GOGA: '<path d="M1 13h16M5 3v13M13 3v13M1 7c2 0 3-1 4-3 2 6 6 6 8 0 1 2 2 3 4 3M8 8v5M10 8v5"/>',
     };
-    const colors = { park: "#267064", forest: "#827047", historic: "#b96145", recreation: "#4c7890", tribal: "#7b6b91" };
+    const colors = {
+      park: "#267064",
+      forest: "#827047",
+      historic: "#b96145",
+      "historic-landmark": "#9b7a43",
+      recreation: "#4c7890",
+      tribal: "#7b6b91",
+    };
     for (const place of places) {
       const button = document.createElement("button");
       button.type = "button";

@@ -48,6 +48,22 @@
     "photoAlt": ""
   },
   {
+    "id": "CHAU",
+    "visited": "2026-08",
+    "name": "Chautauqua Park",
+    "state": "Colorado",
+    "category": "historic-landmark",
+    "kind": "National Historic Landmark",
+    "center": [-105.28252, 39.99891],
+    "bounds": [
+      [-105.28252, 39.99891],
+      [-105.28252, 39.99891]
+    ],
+    "url": "https://www.chautauqua.com/",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
     "id": "CUVA",
     "visited": "2026-06",
     "name": "Cuyahoga Valley",
