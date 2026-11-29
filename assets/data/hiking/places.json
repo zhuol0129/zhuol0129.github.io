@@ -80,6 +80,22 @@
     "photoAlt": ""
   },
   {
+    "id": "EVER",
+    "visited": "2015-12",
+    "name": "Everglades",
+    "state": "Florida",
+    "category": "park",
+    "kind": "National Park",
+    "center": [-80.95484, 25.28257],
+    "bounds": [
+      [-81.52084, 24.85675],
+      [-80.38848, 25.89219]
+    ],
+    "url": "https://www.nps.gov/ever/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
     "id": "GOGA",
     "visited": "2026-11",
     "name": "Golden Gate Bridge",

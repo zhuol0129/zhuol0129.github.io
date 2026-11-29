@@ -13,7 +13,7 @@ nav: false
 <div class="hiking-atlas" data-baseurl="{{ site.baseurl }}">
   <div class="atlas-topline">
     <a class="atlas-back" href="{{ '/beyond/' | relative_url }}">&larr; Beyond</a>
-    <span>Parks &amp; forests <span class="atlas-count">13</span></span>
+    <span>Parks &amp; forests <span class="atlas-count">14</span></span>
   </div>
   <section class="atlas-frame" aria-label="Places I've visited">
     <div id="hiking-map" class="atlas-map" aria-label="Interactive United States map"></div>
@@ -48,6 +48,7 @@ nav: false
     <button type="button" data-place="CAVE" aria-pressed="false" disabled>Carlsbad Caverns</button>
     <button type="button" data-place="CUVA" aria-pressed="false" disabled>Cuyahoga Valley</button>
     <button type="button" data-place="DEVA" aria-pressed="false" disabled>Death Valley</button>
+    <button type="button" data-place="EVER" aria-pressed="false" disabled>Everglades</button>
     <button type="button" data-place="GOGA" data-kind="recreation" aria-pressed="false" disabled>Golden Gate Bridge</button>
     <button type="button" data-place="GUMO" aria-pressed="false" disabled>Guadalupe Mountains</button>
     <button type="button" data-place="HOBE" data-kind="recreation" aria-pressed="false" disabled>Horseshoe Bend</button>
