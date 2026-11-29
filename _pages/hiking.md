@@ -13,7 +13,7 @@ nav: false
 <div class="hiking-atlas" data-baseurl="{{ site.baseurl }}">
   <div class="atlas-topline">
     <a class="atlas-back" href="{{ '/beyond/' | relative_url }}">&larr; Beyond</a>
-    <span>Parks &amp; forests <span class="atlas-count">11</span></span>
+    <span>Parks &amp; forests <span class="atlas-count">13</span></span>
   </div>
   <section class="atlas-frame" aria-label="Places I've visited">
     <div id="hiking-map" class="atlas-map" aria-label="Interactive United States map"></div>
@@ -39,16 +39,18 @@ nav: false
     <span class="atlas-gesture" aria-hidden="true">Drag to wander · click a pin</span>
   </section>
   <div class="atlas-under-map">
-    <p class="atlas-legend"><span data-kind="park">National park</span><span data-kind="forest">National forest</span><span data-kind="historic">Historic park</span></p>
+    <p class="atlas-legend"><span data-kind="park">National park</span><span data-kind="forest">National forest</span><span data-kind="historic">Historic park</span><span data-kind="recreation">National recreation area</span><span data-kind="tribal">Tribal park</span></p>
     <span class="atlas-selection-status" role="status" aria-live="polite"></span>
   </div>
   <nav class="atlas-places" aria-label="Visited places">
     <button type="button" data-place="ACAD" aria-pressed="false" disabled>Acadia</button>
+    <button type="button" data-place="ANTE" data-kind="tribal" aria-pressed="false" disabled>Antelope Canyon</button>
     <button type="button" data-place="CAVE" aria-pressed="false" disabled>Carlsbad Caverns</button>
     <button type="button" data-place="CUVA" aria-pressed="false" disabled>Cuyahoga Valley</button>
     <button type="button" data-place="DEVA" aria-pressed="false" disabled>Death Valley</button>
-    <button type="button" data-place="GOGA" aria-pressed="false" disabled>Golden Gate Bridge</button>
+    <button type="button" data-place="GOGA" data-kind="recreation" aria-pressed="false" disabled>Golden Gate Bridge</button>
     <button type="button" data-place="GUMO" aria-pressed="false" disabled>Guadalupe Mountains</button>
+    <button type="button" data-place="HOBE" data-kind="recreation" aria-pressed="false" disabled>Horseshoe Bend</button>
     <button type="button" data-place="JOTR" aria-pressed="false" disabled>Joshua Tree</button>
     <button type="button" data-place="PISG" data-kind="forest" aria-pressed="false" disabled>Pisgah</button>
     <button type="button" data-place="SAAN" data-kind="historic" aria-pressed="false" disabled>San Antonio Missions</button>

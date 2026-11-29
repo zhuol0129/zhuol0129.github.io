@@ -16,6 +16,22 @@
     "photoAlt": ""
   },
   {
+    "id": "ANTE",
+    "visited": "2023-11",
+    "name": "Antelope Canyon",
+    "state": "Arizona",
+    "category": "tribal",
+    "kind": "Navajo Tribal Park",
+    "center": [-111.36576, 36.89755],
+    "bounds": [
+      [-111.36576, 36.89755],
+      [-111.36576, 36.89755]
+    ],
+    "url": "https://navajonationparks.org/navajo-tribal-parks/lake-powell/",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
     "id": "CAVE",
     "visited": "2023-02",
     "name": "Carlsbad Caverns",
@@ -68,7 +84,7 @@
     "visited": "2026-11",
     "name": "Golden Gate Bridge",
     "state": "California",
-    "category": "park",
+    "category": "recreation",
     "kind": "National Recreation Area",
     "center": [-122.47794, 37.81889],
     "bounds": [
@@ -92,6 +108,22 @@
       [-104.71119, 32.00041]
     ],
     "url": "https://www.nps.gov/gumo/index.htm",
+    "photo": null,
+    "photoAlt": ""
+  },
+  {
+    "id": "HOBE",
+    "visited": "2023-11",
+    "name": "Horseshoe Bend",
+    "state": "Arizona",
+    "category": "recreation",
+    "kind": "National Recreation Area",
+    "center": [-111.50291, 36.87746],
+    "bounds": [
+      [-111.50291, 36.87746],
+      [-111.50291, 36.87746]
+    ],
+    "url": "https://www.nps.gov/glca/planyourvisit/horseshoe-bend.htm",
     "photo": null,
     "photoAlt": ""
   },

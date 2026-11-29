@@ -156,7 +156,7 @@ if (atlas) {
       forest: '<path d="m9 2-4 5h2l-4 5h5v4h2v-4h5l-4-5h2L9 2Z"/>',
       historic: '<path d="M3 16V7l6-4 6 4v9M1 16h16M6 16v-6h6v6M7 6h4"/>',
     };
-    const colors = { park: "#267064", forest: "#827047", historic: "#b96145" };
+    const colors = { park: "#267064", forest: "#827047", historic: "#b96145", recreation: "#4c7890", tribal: "#7b6b91" };
     for (const place of places) {
       const button = document.createElement("button");
       button.type = "button";
@@ -166,7 +166,7 @@ if (atlas) {
       button.setAttribute("aria-label", `${place.name} ${place.kind}`);
       button.setAttribute("aria-pressed", "false");
       // These are fixed UI symbols, not place data or supplied HTML.
-      button.innerHTML = `<svg class="atlas-pin-stem" aria-hidden="true"><line x1="16" y1="16"/><circle r="3"/></svg><span class="atlas-pin-face"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true">${symbols[place.category]}</svg></span><span class="atlas-pin-label"></span>`;
+      button.innerHTML = `<svg class="atlas-pin-stem" aria-hidden="true"><line x1="16" y1="16"/><circle r="3"/></svg><span class="atlas-pin-face"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true">${symbols[place.category] || symbols.park}</svg></span><span class="atlas-pin-label"></span>`;
       button.querySelector(".atlas-pin-label").textContent = place.name;
       button.addEventListener("click", (event) => {
         event.stopPropagation();
@@ -176,10 +176,10 @@ if (atlas) {
       markers.push({ marker, button, place });
     }
 
-    // Separate the three close Southwest pins only at overview scale. Stems end at the true coordinates.
+    // Separate nearby Southwest pins at overview scale. Stems end at the true coordinates.
     function spreadPins() {
       const spread = Math.max(0, Math.min(1, (6 - map.getZoom()) / 2));
-      const offsets = { CAVE: [26, 0], GUMO: [-8, 26], WHSA: [-12, -22] };
+      const offsets = { CAVE: [26, 0], GUMO: [-8, 26], WHSA: [-12, -22], ANTE: [24, 18], HOBE: [-17, 14], ZION: [-12, -25] };
       markers.forEach(({ marker, button, place }) => {
         const offset = (offsets[place.id] || [0, -7]).map((value) => value * spread);
         marker.setOffset(offset);
