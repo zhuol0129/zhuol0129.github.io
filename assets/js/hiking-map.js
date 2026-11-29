@@ -61,14 +61,8 @@ if (atlas) {
           { id: "states", type: "fill", source: "states", paint: { "fill-color": "#f6f4e9" } },
           { id: "state-edges", type: "line", source: "states", paint: { "line-color": "#b4bfae", "line-width": 0.65 } },
           { id: "lakes", type: "fill", source: "lakes", paint: { "fill-color": "#dce8e4" } },
-          { id: "park-fill", type: "fill", source: "places", paint: { "fill-color": color, "fill-opacity": 0.65 } },
-          { id: "park-edge", type: "line", source: "places", paint: { "line-color": color, "line-width": ["case", active, 2.5, 1.2] } },
-          {
-            id: "park-rise",
-            type: "fill-extrusion",
-            source: "places",
-            paint: { "fill-extrusion-color": color, "fill-extrusion-height": 0, "fill-extrusion-opacity": 0.8 },
-          },
+          { id: "park-fill", type: "fill", source: "places", paint: { "fill-color": color, "fill-opacity": ["case", active, 0.2, 0.12] } },
+          { id: "park-edge", type: "line", source: "places", paint: { "line-color": color, "line-width": ["case", active, 1.2, 0.7] } },
         ],
       },
     });
@@ -159,8 +153,9 @@ if (atlas) {
       park: '<path d="m2 13 5-9 4 6 2-3 4 6H2Z"/><path d="m5.3 7 1.7 2 1.7-2"/>',
       forest: '<path d="m9 2-4 5h2l-4 5h5v4h2v-4h5l-4-5h2L9 2Z"/>',
       historic: '<path d="M3 16V7l6-4 6 4v9M1 16h16M6 16v-6h6v6M7 6h4"/>',
+      landmark: '<path d="M1 13h16M5 3v13M13 3v13M1 7c2 0 3-1 4-3 2 6 6 6 8 0 1 2 2 3 4 3M8 8v5M10 8v5"/>',
     };
-    const colors = { park: "#267064", forest: "#827047", historic: "#b96145", recreation: "#4c7890", tribal: "#7b6b91" };
+    const colors = { park: "#267064", forest: "#827047", historic: "#b96145", recreation: "#4c7890", tribal: "#7b6b91", landmark: "#716c62" };
     for (const place of places) {
       const button = document.createElement("button");
       button.type = "button";
@@ -283,12 +278,10 @@ if (atlas) {
         clearSelection();
         tilted = false;
         tiltButton.setAttribute("aria-pressed", "false");
-        map.setPaintProperty("park-rise", "fill-extrusion-height", 0);
         fitOverview();
       } else if (action === "tilt") {
         tilted = !tilted;
         tiltButton.setAttribute("aria-pressed", String(tilted));
-        map.setPaintProperty("park-rise", "fill-extrusion-height", tilted ? ["case", active, 9000, 5000] : 0);
         map.easeTo({ pitch: tilted ? 45 : 0, bearing: tilted ? -12 : 0, duration: duration() });
       } else if (action === "in" || action === "out") {
         map.easeTo({ zoom: map.getZoom() + (action === "in" ? 1 : -1), duration: duration() / 2 });

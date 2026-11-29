@@ -39,7 +39,7 @@ nav: false
     <span class="atlas-gesture" aria-hidden="true">Drag to wander · click a pin</span>
   </section>
   <div class="atlas-under-map">
-    <p class="atlas-legend"><span data-kind="park">National park</span><span data-kind="forest">National forest</span><span data-kind="historic">Historic park</span><span data-kind="recreation">National recreation area</span><span data-kind="tribal">Tribal park</span></p>
+    <p class="atlas-legend"><span data-kind="park">National park</span><span data-kind="forest">National forest</span><span data-kind="historic">Historic park</span><span data-kind="recreation">National recreation area</span><span data-kind="tribal">Tribal park</span><span data-kind="landmark">Landmark</span></p>
     <span class="atlas-selection-status" role="status" aria-live="polite"></span>
   </div>
   <nav class="atlas-places" aria-label="Visited places">
@@ -49,7 +49,7 @@ nav: false
     <button type="button" data-place="CUVA" aria-pressed="false" disabled>Cuyahoga Valley</button>
     <button type="button" data-place="DEVA" aria-pressed="false" disabled>Death Valley</button>
     <button type="button" data-place="EVER" aria-pressed="false" disabled>Everglades</button>
-    <button type="button" data-place="GOGA" data-kind="recreation" aria-pressed="false" disabled>Golden Gate Bridge</button>
+    <button type="button" data-place="GOGA" data-kind="landmark" aria-pressed="false" disabled>Golden Gate Bridge</button>
     <button type="button" data-place="GUMO" aria-pressed="false" disabled>Guadalupe Mountains</button>
     <button type="button" data-place="HOBE" data-kind="recreation" aria-pressed="false" disabled>Horseshoe Bend</button>
     <button type="button" data-place="JOTR" aria-pressed="false" disabled>Joshua Tree</button>
