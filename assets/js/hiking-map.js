@@ -179,7 +179,7 @@ if (atlas) {
     // Separate nearby Southwest pins at overview scale. Stems end at the true coordinates.
     function spreadPins() {
       const spread = Math.max(0, Math.min(1, (6 - map.getZoom()) / 2));
-      const offsets = { CAVE: [26, 0], GUMO: [-8, 26], WHSA: [-12, -22], ANTE: [24, 18], HOBE: [-17, 14], ZION: [-12, -25] };
+      const offsets = { CAVE: [26, 0], GUMO: [-8, 26], WHSA: [-12, -22], ANTE: [24, -42], HOBE: [-17, 14], ZION: [-12, -25] };
       markers.forEach(({ marker, button, place }) => {
         const offset = (offsets[place.id] || [0, -7]).map((value) => value * spread);
         marker.setOffset(offset);
