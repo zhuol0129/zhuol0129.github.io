@@ -232,6 +232,14 @@
 .atlas-places [data-kind="historic"]::before {
   background: #b96145;
 }
+.atlas-legend [data-kind="recreation"]::before,
+.atlas-places [data-kind="recreation"]::before {
+  background: #4c7890;
+}
+.atlas-legend [data-kind="tribal"]::before,
+.atlas-places [data-kind="tribal"]::before {
+  background: #7b6b91;
+}
 .atlas-selection-status {
   font-size: 11px;
   color: var(--atlas-muted);
