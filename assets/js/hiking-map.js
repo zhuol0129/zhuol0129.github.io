@@ -11,7 +11,11 @@ if (atlas) {
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const mobile = () => container.clientWidth < 761;
   const duration = () => (reducedMotion.matches ? 0 : 850);
-  const asset = (name) => new URL(`../data/hiking/${name}`, import.meta.url).href;
+  const asset = (name) => {
+    const url = new URL(`../data/hiking/${name}`, import.meta.url);
+    url.search = new URL(import.meta.url).search;
+    return url.href;
+  };
   const overview = [
     [-125, 24],
     [-66, 49.5],
@@ -179,7 +183,7 @@ if (atlas) {
     // Separate nearby Southwest pins at overview scale. Stems end at the true coordinates.
     function spreadPins() {
       const spread = Math.max(0, Math.min(1, (6 - map.getZoom()) / 2));
-      const offsets = { CAVE: [26, 0], GUMO: [-8, 26], WHSA: [-12, -22], ANTE: [24, -42], HOBE: [-17, 14], ZION: [-12, -25] };
+      const offsets = { CAVE: [26, 0], GUMO: [-8, 26], WHSA: [-12, -22], ANTE: [24, -42], HOBE: [-17, mobile() ? 46 : 14], ZION: [-12, -25] };
       markers.forEach(({ marker, button, place }) => {
         const offset = (offsets[place.id] || [0, -7]).map((value) => value * spread);
         marker.setOffset(offset);

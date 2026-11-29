@@ -8,7 +8,7 @@ nav: false
 
 <link rel="stylesheet" href="{{ '/assets/maplibre/6.10.0/maplibre-gl.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/beyond-type.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/hiking-map.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/hiking-map.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="hiking-atlas" data-baseurl="{{ site.baseurl }}">
   <div class="atlas-topline">
@@ -61,4 +61,4 @@ nav: false
   <noscript><p>The interactive map needs JavaScript. Visited places are listed above.</p></noscript>
 </div>
 
-<script type="module" src="{{ '/assets/js/hiking-map.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/js/hiking-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
