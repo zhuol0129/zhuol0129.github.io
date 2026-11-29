@@ -153,9 +153,9 @@ if (atlas) {
       park: '<path d="m2 13 5-9 4 6 2-3 4 6H2Z"/><path d="m5.3 7 1.7 2 1.7-2"/>',
       forest: '<path d="m9 2-4 5h2l-4 5h5v4h2v-4h5l-4-5h2L9 2Z"/>',
       historic: '<path d="M3 16V7l6-4 6 4v9M1 16h16M6 16v-6h6v6M7 6h4"/>',
-      landmark: '<path d="M1 13h16M5 3v13M13 3v13M1 7c2 0 3-1 4-3 2 6 6 6 8 0 1 2 2 3 4 3M8 8v5M10 8v5"/>',
+      GOGA: '<path d="M1 13h16M5 3v13M13 3v13M1 7c2 0 3-1 4-3 2 6 6 6 8 0 1 2 2 3 4 3M8 8v5M10 8v5"/>',
     };
-    const colors = { park: "#267064", forest: "#827047", historic: "#b96145", recreation: "#4c7890", tribal: "#7b6b91", landmark: "#716c62" };
+    const colors = { park: "#267064", forest: "#827047", historic: "#b96145", recreation: "#4c7890", tribal: "#7b6b91" };
     for (const place of places) {
       const button = document.createElement("button");
       button.type = "button";
@@ -165,7 +165,7 @@ if (atlas) {
       button.setAttribute("aria-label", `${place.name} ${place.kind}`);
       button.setAttribute("aria-pressed", "false");
       // These are fixed UI symbols, not place data or supplied HTML.
-      button.innerHTML = `<svg class="atlas-pin-stem" aria-hidden="true"><line x1="16" y1="16"/><circle r="3"/></svg><span class="atlas-pin-face"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true">${symbols[place.category] || symbols.park}</svg></span><span class="atlas-pin-label"></span>`;
+      button.innerHTML = `<svg class="atlas-pin-stem" aria-hidden="true"><line x1="16" y1="16"/><circle r="3"/></svg><span class="atlas-pin-face"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true">${symbols[place.id] || symbols[place.category] || symbols.park}</svg></span><span class="atlas-pin-label"></span>`;
       button.querySelector(".atlas-pin-label").textContent = place.name;
       button.addEventListener("click", (event) => {
         event.stopPropagation();

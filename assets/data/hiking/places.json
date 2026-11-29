@@ -100,14 +100,14 @@
     "visited": "2026-11",
     "name": "Golden Gate Bridge",
     "state": "California",
-    "category": "landmark",
-    "kind": "Bridge",
+    "category": "recreation",
+    "kind": "National Recreation Area",
     "center": [-122.47794, 37.81889],
     "bounds": [
       [-122.47794, 37.81889],
       [-122.47794, 37.81889]
     ],
-    "url": "https://www.goldengate.org/bridge/",
+    "url": "https://www.nps.gov/goga/index.htm",
     "photo": null,
     "photoAlt": ""
   },
